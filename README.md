@@ -5,9 +5,9 @@ An end-to-end Business Intelligence and data visualization project built in **Ta
 ---
 
 ## Live Project Links
-* **Interactive Tableau Public Dashboard:** [View Dashboard](PASTE_YOUR_TABLEAU_DASHBOARD_LINK_HERE)
-* **11-Point Tableau Public Story:** [View Story](PASTE_YOUR_TABLEAU_STORY_LINK_HERE)
-* **Project Walkthrough Demo Video:** [Watch Demo Video](PASTE_YOUR_DEMO_VIDEO_LINK_HERE)
+* **Interactive Tableau Public Dashboard:** [View Dashboard](https://public.tableau.com/views/ElectricVehicleMarketPerformanceInsights_17972301814570/EVMarketPerformanceDashboard?:language=en-US&:sid=&:display_count=n&:origin=viz_share_link)
+* **11-Point Tableau Public Story:** [View Story](https://public.tableau.com/shared/BKSMKHYR7?:display_count=n&:origin=viz_share_link)
+* **Project Walkthrough Demo Video:** [Watch Demo Video](https://drive.google.com/file/d/1j1Myer2GIH2u_aQOUYv1LeqmkoPeih1a/view?usp=drive_link)
 
 ---
 
